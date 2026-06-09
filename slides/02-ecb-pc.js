@@ -7,7 +7,7 @@
     <div class="timeline"><div class="tline-time">13:45</div>
       <div class="tline-body"><b>금리 결정(Rate Announcement)</b> 보도자료 발표. 이후 45분간 시장은 정책 액션에만 반응.</div></div>
     <div class="timeline"><div class="tline-time market">14:30</div>
-      <div class="tline-body"><b>기자회견 시작</b> — 미리 준비한 약 5쪽 <strong>성명서(Introductory/Monetary Policy Statement)</strong> 낭독 → <strong>이게 톤 분석 대상</strong>. 이어 Q&amp;A.</div></div>
+      <div class="tline-body"><b>기자회견 시작</b> — 미리 준비한 <strong>성명서(Introductory/Monetary Policy Statement)</strong> 낭독 → <strong>이게 톤 분석 대상</strong>. 이어 Q&amp;A.</div></div>
     <div class="timeline"><div class="tline-time green">~15:30</div>
       <div class="tline-body">기자회견 종료. 시장은 톤을 흡수하며 가격 조정. 논문은 <b>PC 전일 종가 → 당일 종가</b> 일별 윈도우.</div></div>
     <div class="tip">💡 <b>왜 ECB만 가능한가:</b> Fed의 FOMC는 금리 발표와 기자회견이 거의 동시라 둘을 분리하기 어렵습니다.
