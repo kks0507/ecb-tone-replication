@@ -3,7 +3,7 @@
   html:`
     <span class="eyebrow">재현 범위 — 무엇을, 어디까지</span>
     <h2 class="title">표본 <span class="hl2">2007–2021</span>, 주식·국채 일별, Table 5 베이스라인</h2>
-    <p>지도교수 협의로 범위를 좁혔습니다: <strong>(i) 주식·국채 일별 수익률</strong>, <strong>(ii) Table 5 베이스라인 회귀</strong>가 핵심 산출물.</p>
+    <p>재현 범위를 다음과 같이 좁혔습니다: <strong>(i) 주식·국채 일별 수익률</strong>, <strong>(ii) Table 5 베이스라인 회귀</strong>가 핵심 산출물.</p>
     <h3>표본 시작이 2007인 이유 (데이터 선정)</h3>
     <table>
       <tr><th>데이터</th><th>소스</th><th>일별 시작</th><th>판정</th></tr>
